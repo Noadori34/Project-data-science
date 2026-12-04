@@ -1,0 +1,3 @@
+backbone,epochs_run,best_epoch,external_val_auc,minutes
+TinyUSFM,15,12,0.7588,
+USF-MAE,15,14,0.9217,
