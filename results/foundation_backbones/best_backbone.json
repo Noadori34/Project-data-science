@@ -1,19 +1,19 @@
 {
-  "run": "USF-MAE__stage1__last2",
-  "backbone": "USF-MAE",
+  "run": "URFM__stage1__last2",
+  "backbone": "URFM",
   "init": "stage1",
   "mode": "last2",
   "unfreeze_blocks": 2,
   "timm_arch": "vit_base_patch16_224",
   "timm_kwargs": {},
-  "pretrained_file": "weights/foundation/USF-MAE_full_pretrain_43dataset_100epochs.pt",
-  "stage1_backbone": "results/checkpoints/foundation_backbones/stage1/USF-MAE_backbone.pt",
-  "fold_checkpoints": "results/checkpoints/foundation_backbones/stage2/USF-MAE__stage1__last2/fold_{k}.pt",
-  "oof_predictions": "results/foundation_backbones/stage2/USF-MAE__stage1__last2/oof_predictions.csv",
+  "pretrained_file": "weights/foundation/mae_vit_base_patch16_dec768d8b_all_biomedclip_1199.pth",
+  "stage1_backbone": "results/checkpoints/foundation_backbones/stage1/URFM_backbone.pt",
+  "fold_checkpoints": "results/checkpoints/foundation_backbones/stage2/URFM__stage1__last2/fold_{k}.pt",
+  "oof_predictions": "results/foundation_backbones/stage2/URFM__stage1__last2/oof_predictions.csv",
   "selected_on": "mean inner-validation ROC-AUC",
-  "val_auc": 0.84,
-  "pooled_oof_auc": 0.828,
-  "mean_fold_auc": 0.8283,
+  "val_auc": 0.8873,
+  "pooled_oof_auc": 0.8739,
+  "mean_fold_auc": 0.8801,
   "config": {
     "seed": 42,
     "image_size": 224,
@@ -35,9 +35,7 @@
     "lr_backbone": 5e-05,
     "weight_decay": 0.05
   },
-  "backbones_skipped": [
-    "URFM"
-  ],
+  "backbones_skipped": [],
   "library_versions": {
     "torch": "2.11.0+cu130",
     "timm": "1.0.30"
