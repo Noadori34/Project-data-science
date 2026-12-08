@@ -1,0 +1,13 @@
+{
+  "base_backbone": "URFM__stage1__last2",
+  "best_guided_run": "URFM__stage1__last2_guided_lam2",
+  "best_lambda": 2.0,
+  "val_auc": 0.8858,
+  "pooled_oof_auc": 0.8829,
+  "mean_fold_auc": 0.8864,
+  "pointing_game_acc": 0.6636,
+  "mean_lesion_iou": 0.3255,
+  "oof_predictions": "results/guided_attention/URFM__stage1__last2_guided_lam2/oof_predictions.csv",
+  "oof_xai_metrics": "results/guided_attention/URFM__stage1__last2_guided_lam2/oof_xai_metrics.csv",
+  "fold_checkpoints": "results/checkpoints/guided_attention/URFM__stage1__last2_guided_lam2/fold_{k}.pt"
+}
