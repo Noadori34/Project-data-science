@@ -1,0 +1,76 @@
+{
+  "base_from_notebook15": {
+    "run": "URFM__stage1__att-global__lam0.1",
+    "init": "stage1",
+    "pooling": "att+global",
+    "lam": 0.1,
+    "val_auc": 0.895800659159848,
+    "val_cosine": 0.6901106440941108,
+    "oof_auc": 0.8846833152370611,
+    "epochs": 13.4,
+    "minutes": 13.97430518468221
+  },
+  "selected_runs": {
+    "MT": "MT__groups6__a0.5__b0.1",
+    "MT0": "MT__groups6__a0.5__b0"
+  },
+  "selected_on": "mean inner-validation ROC-AUC (binary output)",
+  "alphas": [
+    0.2,
+    0.5,
+    1.0
+  ],
+  "betas": [
+    0.1,
+    0.0
+  ],
+  "label_sets": {
+    "types11": [
+      "PCD",
+      "HC",
+      "LIT",
+      "SCY",
+      "CCY",
+      "PYR",
+      "ANG",
+      "SRM",
+      "HYD",
+      "CT",
+      "CE"
+    ],
+    "groups6": [
+      "PCD",
+      "HC",
+      "Cyst",
+      "Pyramid",
+      "Hydronephrosis",
+      "Others"
+    ]
+  },
+  "config": {
+    "seed": 42,
+    "image_size": 224,
+    "batch_size": 16,
+    "class_weighted": true,
+    "sensitivity_targets": [
+      0.9,
+      0.95
+    ],
+    "min_kidney_coverage": 0.8,
+    "rotation_degrees": 15
+  },
+  "settings": {
+    "epochs": 15,
+    "patience": 5,
+    "lr_head": 0.001,
+    "lr_backbone": 5e-05,
+    "weight_decay": 0.05
+  },
+  "fold_checkpoints": "results/checkpoints/multitask/runs/<run>/fold_{k}.pt",
+  "rebuild": "MultiTaskClassifier(make_backbone(init), pooling, n_types).load_state_dict(trainable_state, strict=False)",
+  "library_versions": {
+    "torch": "2.11.0+cu130",
+    "timm": "1.0.30"
+  },
+  "smoke": false
+}
